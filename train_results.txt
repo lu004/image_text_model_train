@@ -1,0 +1,157 @@
+Downloading readme: 100%
+ 24.0/24.0 [00:00<00:00, 2.88kB/s]
+Downloading data: 100%
+ 859k/859k [00:00<00:00, 2.73MB/s]
+Downloading data: 100%
+ 788k/788k [00:00<00:00, 5.42MB/s]
+Downloading data: 100%
+ 873k/873k [00:00<00:00, 7.86MB/s]
+Downloading data: 100%
+ 945k/945k [00:00<00:00, 2.22MB/s]
+Downloading data: 100%
+ 883k/883k [00:00<00:00, 3.61MB/s]
+Downloading data: 100%
+ 835k/835k [00:00<00:00, 7.30MB/s]
+Downloading data: 100%
+ 701k/701k [00:00<00:00, 4.17MB/s]
+Downloading data: 100%
+ 777k/777k [00:00<00:00, 6.51MB/s]
+Downloading data: 100%
+ 819k/819k [00:00<00:00, 7.56MB/s]
+Downloading data: 100%
+ 756k/756k [00:00<00:00, 6.31MB/s]
+Downloading data: 100%
+ 755k/755k [00:00<00:00, 3.72MB/s]
+Downloading data: 100%
+ 870k/870k [00:00<00:00, 5.48MB/s]
+Downloading data: 100%
+ 740k/740k [00:00<00:00, 7.05MB/s]
+Downloading data: 100%
+ 1.50k/1.50k [00:00<00:00, 24.4kB/s]
+Generating train split: 100%
+ 13/13 [00:00<00:00, 314.20 examples/s]
+len(all_prompts)=13
+config.json: 100%
+ 782/782 [00:00<00:00, 100kB/s]
+The `load_in_4bit` and `load_in_8bit` arguments are deprecated and will be removed in the future versions. Please, pass a `BitsAndBytesConfig` object in `quantization_config` argument instead.
+model.safetensors.index.json: 100%
+ 19.9k/19.9k [00:00<00:00, 2.51MB/s]
+Fetching 2 files: 100%
+ 2/2 [00:30<00:00, 30.62s/it]
+model-00001-of-00002.safetensors: 100%
+ 4.99G/4.99G [00:30<00:00, 243MB/s]
+model-00002-of-00002.safetensors: 100%
+ 4.53G/4.53G [00:24<00:00, 257MB/s]
+Loading checkpoint shards: 100%
+ 2/2 [00:09<00:00,  4.73s/it]
+model_index.json: 100%
+ 536/536 [00:00<00:00, 73.2kB/s]
+Fetching 12 files: 100%
+ 12/12 [00:01<00:00,  2.62it/s]
+config.json: 100%
+ 613/613 [00:00<00:00, 31.8kB/s]
+special_tokens_map.json: 100%
+ 588/588 [00:00<00:00, 34.5kB/s]
+merges.txt: 100%
+ 525k/525k [00:00<00:00, 885kB/s]
+model.safetensors: 100%
+ 246M/246M [00:01<00:00, 210MB/s]
+tokenizer_config.json: 100%
+ 705/705 [00:00<00:00, 83.8kB/s]
+special_tokens_map.json: 100%
+ 2.54k/2.54k [00:00<00:00, 252kB/s]
+vocab.json: 100%
+ 1.06M/1.06M [00:01<00:00, 767kB/s]
+spiece.model: 100%
+ 792k/792k [00:00<00:00, 12.7MB/s]
+tokenizer.json: 100%
+ 2.42M/2.42M [00:00<00:00, 2.81MB/s]
+tokenizer_config.json: 100%
+ 20.8k/20.8k [00:00<00:00, 2.40MB/s]
+scheduler_config.json: 100%
+ 273/273 [00:00<00:00, 29.6kB/s]
+Loading pipeline components...: 100%
+ 5/5 [00:00<00:00,  7.29it/s]
+You set `add_prefix_space`. The tokenizer needs to be converted from the slow tokenizers
+Encoding prompts.: 100%
+ 13/13 [00:03<00:00,  6.79it/s]
+Max memory allocated: 7.867 GB
+len(data)=13
+len(df)=13
+Data successfully serialized to embeddings_alphonse_mucha.parquet
+
+
+# step2
+
+{'time_shift_type', 'use_karras_sigmas', 'invert_sigmas', 'shift_terminal', 'use_exponential_sigmas', 'use_beta_sigmas'} was not found in config. Values will be initialized to default values.
+All model checkpoint weights were used when initializing AutoencoderKL.
+
+All the weights of AutoencoderKL were initialized from the model checkpoint at black-forest-labs/FLUX.1-dev.
+If your task is similar to the task the model of the checkpoint was trained on, you can already use AutoencoderKL for predictions without further training.
+The device_map was not initialized. Setting device_map to {: {current_device}}. If you want to use the model for inference, please set device_map ='auto'
+Fetching3 files: 100%
+ 3/3 [00:50<00:00, 50.17s/it]
+Instantiating FluxTransformer2DModel model under default dtype torch.float16.
+{'out_channels', 'axes_dims_rope'} was not found in config. Values will be initialized to default values.
+Loading checkpoint shards: 100%
+ 3/3 [00:11<00:00,3.57s/it]
+All model checkpoint weights were used when initializing FluxTransformer2DModel.
+
+All the weights of FluxTransformer2DModel were initialized from the model checkpoint at black-forest-labs/FLUX.1-dev.
+If your task is similar to the task the model of the checkpoint was trained on, you can already use FluxTransformer2DModel for predictions without further training.
+trainable params: 4669440 || all params: 11906077760
+Caching latents: 100%
+ 13/13 [00:00<00:00, 25.65it/s]
+wandb: Currently logged in as: derekliu2021 to https://api.wandb.ai. Use `wandb login --relogin` to force relogin
+Tracking run with wandb version 0.20.1
+Run data is saved locally in /content/drive/My Drive/flux_lora_quant/wandb/run-20250618_134828-nwilfmpi
+Syncing run rare-voice-24 to Weights & Biases (docs)
+View project at https://wandb.ai/derekliu2021/dreambooth-flux-dev-lora-alphonse-mucha
+View run at https://wandb.ai/derekliu2021/dreambooth-flux-dev-lora-alphonse-mucha/runs/nwilfmpi
+Steps: 100%
+ 700/700 [42:33<00:00,3.15s/it, loss=0.599, lr=0.0001]
+Model weights saved in alphonse_mucha_lora_flux_nf4/checkpoint-100/pytorch_lora_weights.safetensors
+Model weights saved in alphonse_mucha_lora_flux_nf4/checkpoint-200/pytorch_lora_weights.safetensors
+Model weights saved in alphonse_mucha_lora_flux_nf4/checkpoint-300/pytorch_lora_weights.safetensors
+Model weights saved in alphonse_mucha_lora_flux_nf4/checkpoint-400/pytorch_lora_weights.safetensors
+Model weights saved in alphonse_mucha_lora_flux_nf4/checkpoint-500/pytorch_lora_weights.safetensors
+Model weights saved in alphonse_mucha_lora_flux_nf4/checkpoint-600/pytorch_lora_weights.safetensors
+Model weights saved in alphonse_mucha_lora_flux_nf4/checkpoint-700/pytorch_lora_weights.safetensors
+Model weights saved in alphonse_mucha_lora_flux_nf4/pytorch_lora_weights.safetensors
+Pipeline memory usage: 8.385 GB
+
+
+Run history:
+
+loss	▂▄▂▅▆▇▁▅▂▆▃▅▃▅▃▅▁▄█▃▄▃▅▄▅▄▅▂▇▄▃▁▅▅▆▆▅▁▁▁
+lr	▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁
+
+Run summary:
+
+loss	0.5993
+lr	0.0001
+
+View run rare-voice-24 at: https://wandb.ai/derekliu2021/dreambooth-flux-dev-lora-alphonse-mucha/runs/nwilfmpi
+View project at: https://wandb.ai/derekliu2021/dreambooth-flux-dev-lora-alphonse-mucha
+Synced 5 W&B file(s), 0 media file(s), 0 artifact file(s) and 0 other file(s)
+Find logs at: ./wandb/run-20250618_134828-nwilfmpi/logs
+
+
+/usr/local/lib/python3.11/dist-packages/huggingface_hub/utils/_auth.py:94: UserWarning:
+The secret `HF_TOKEN` does not exist in your Colab secrets.
+To authenticate with the Hugging Face Hub, create a token in your settings tab (https://huggingface.co/settings/tokens), set it as secret in your Google Colab and restart your session.
+You will be able to reuse this secret in all of your notebooks.
+Please note that authentication is recommended but still optional to access public models or datasets.
+  warnings.warn(
+Fetching  3  files:  100%
+  3/3  [00:00<00:00,  244.82it/s]
+Loading  checkpoint  shards:  100%
+  3/3  [01:51<00:00,  34.29s/it]
+Loading  checkpoint  shards:  100%
+  2/2  [00:46<00:00,  23.35s/it]
+Loading  pipeline  components...:  100%
+  7/7  [00:02<00:00, 2.69it/s]
+You set `add_prefix_space`. The tokenizer needs to be converted from the slow tokenizers
+No LoRA keys associated to CLIPTextModel found with the prefix='text_encoder'. This is safe to ignore if LoRA state dict didn't originally have any CLIPTextModel related params. You can also try specifying `prefix=None` to resolve the warning. Otherwise, open an issue if you think it's unexpected: https://github.com/huggingface/diffusers/issues/new
+100%
+  28/28  [01:03<00:00,2.17s/it]
